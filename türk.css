@@ -1,0 +1,8 @@
+H1 {
+    color: #D4AF37;
+}
+
+p, h2, h3, h4 ,ul {
+    color: white;
+    text-shadow: 2px 2px 6px black;
+}
